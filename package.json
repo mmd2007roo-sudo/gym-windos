@@ -1,0 +1,8 @@
+{
+  "name": "fittrack-pro-windows",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}
